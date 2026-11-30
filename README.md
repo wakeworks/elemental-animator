@@ -9,10 +9,10 @@ Introduces easily integratable animations for your elemental blocks
 
 ## Requirements
 
-* silverstripe/framework ^4.4 || ^5
-* silverstripe/elemental ^4 || ^5
+* silverstripe/framework ^6 (for Silverstripe 4/5 use version 1.x)
+* dnadesign/silverstripe-elemental ^6
 
-This module was only tested on >= 4.10.
+Version 2.x supports Silverstripe 6. Use 1.x for Silverstripe 4 and 5.
 
 ## Installation
 
